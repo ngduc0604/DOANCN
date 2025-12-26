@@ -1,0 +1,54 @@
+{
+  "hotels": {
+    "hotel_50": {
+      "id": "hotel_50",
+      "name": "TAM COC SUNSHINE HOTEL",
+      "address": "491C Ninh Thắng, Hoa Lư, Ninh Bình, Việt Nam",
+      "area": "ninh bình",
+      "availableRooms": 10,
+      "description": "Nằm ở Ninh Bình, cách Chùa Bái Đính 25 km, TAM COC SUNSHINE HOTEL cung cấp chỗ nghỉ có hồ bơi ngoài trời, chỗ đậu xe riêng miễn phí, khu vườn và phòng chờ chung. Ngoài sân hiên, khách sạn 3 sao này có các phòng được trang bị điều hòa và Wi-Fi miễn phí, trong đó mỗi phòng sẽ có phòng tắm riêng. Chỗ nghỉ này cung cấp dịch vụ phòng, máy ATM và dịch vụ thu đổi ngoại tệ cho khách.",
+      "distance": 4.5,
+      "freeCancel": false,
+      "noPrepayment": false,
+      "priceNew": 750000,
+      "priceOld": 900000,
+      "rating": 5.0,
+      "ratingCount": 25,
+      "reviewSummary": "Tuyệt vời",
+      "stars": 5,
+      "latitude": 20.217002605904984,
+      "longitude": 105.94616493947582,
+      "imageUrls": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/662939867.jpg?k=73cc5f95f36c315c2cf7a60561008c02202f8b49b4447bc99abfd8ec1d99f392&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max500/227491923.jpg?k=b9cc2ad80414e3697b45e1a1733856dc6da837cacbf78913d40a530366f45176&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max500/224723039.jpg?k=3736b17c115a22bf8469a72b1b2c225399584d4ee928286a9dbff2fcf4b78444&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max300/227488926.jpg?k=929d8412cf42f5ac042dd8ac1ff74ef79f68d2b70265e7380aac8cffaf496036&o="
+      ]
+    },
+    "hotel_51":{
+      "id": "hotel_51",
+      "name": "Athena Hotel Quy Nhơn",
+      "address": "08 Lê Lai, phường Ngô Mây, Quy Nhơn, Việt Nam",
+      "area": "quy nhơn",
+      "availableRooms": 10,
+      "description": "Tọa lạc ở Quy Nhơn, cách Bãi biển Quy Nhơn 4 phút đi bộ, Athena Hotel Quy Nhơn cung cấp chỗ nghỉ có hồ bơi ngoài trời, chỗ đậu xe riêng miễn phí, phòng chờ chung và sân hiên. Ở đây có trung tâm chăm sóc sức khỏe, quầy bar và nhà hàng phục vụ ẩm thực Việt. Chỗ nghỉ cung cấp lễ tân 24/24, dịch vụ đưa đón sân bay, dịch vụ phòng và Wi-Fi miễn phí.",
+      "distance": 3.5,
+      "freeCancel": false,
+      "noPrepayment": true,
+      "priceNew": 630000,
+      "priceOld": 800000,
+      "rating": 8.3,
+      "ratingCount": 3,
+      "reviewSummary": "Tuyệt vời",
+      "stars": 3,
+      "latitude": 13.762538886189459,
+      "longitude": 109.22010673934246 ,
+      "imageUrls": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/531924340.jpg?k=4c138cdad5f18784b8370562ee101507b85676f5b644ef8f293d8f1fde86649c&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max500/339633953.jpg?k=0f2e02d0b60804d95afb857b9a3f9f8979d1b29ca10d729b91906bcb9543be0e&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max500/339633946.jpg?k=8c96267bec70af1163d2d596a373857449517d0b8de0ce535c9796d7d0175efd&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max300/271496642.jpg?k=e6d89641a74f2a7bd54a1853d4bce4e699a7f607cbadcacc3f8c4ea519002534&o="
+      ]
+    }
+  }
+}
